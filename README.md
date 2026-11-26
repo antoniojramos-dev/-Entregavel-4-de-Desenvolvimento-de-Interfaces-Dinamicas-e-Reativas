@@ -44,27 +44,3 @@ O React segue o princípio do **fluxo de dados unidirecional** (*One-Way Data Fl
 3. **Eventos para cima (`Callbacks`):** Como componentes filhos não podem alterar diretamente as `props` que recebem, o Pai também passa funções atualizadoras via `props` (ex.: `<Formulario onAdicionarTarefa={adicionarTarefa} />`). Quando ocorre uma ação do usuário no Filho (como clicar em "Adicionar"), o Filho invoca essa função de *callback*, notificando o Pai.
 4. **Atualização e Sincronização:** O Pai atualiza seu próprio estado via `setState`, re-renderiza a si mesmo e envia os novos dados atualizados para baixo novamente, mantendo toda a árvore de componentes sincronizada.
 
----
-
-## 🚀 Como Executar Localmente
-
-```bash
-# 1. Instalar as dependências
-npm install
-
-# 2. Rodar o servidor de desenvolvimento
-npm run dev
-```
-
----
-
-## 📦 Como Enviar para o GitHub
-
-```bash
-git init
-git add .
-git commit -m "feat: implementa lifting state up, gerenciador de tarefas e useEffect com cleanup"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-git push -u origin main
-```
